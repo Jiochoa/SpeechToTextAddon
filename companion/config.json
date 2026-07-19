@@ -1,0 +1,13 @@
+{
+    "ptt_key": "f9",
+    "chat_prefix": "/p",
+    "model_size": "base.en",
+    "language": "en",
+    "message_prefix": "[Voice]",
+    "max_chat_length": 255,
+    "require_wow_focus": true,
+    "wow_window_title": "World of Warcraft",
+    "key_delay_seconds": 0.05,
+    "sample_rate": 16000,
+    "input_device": null
+}
